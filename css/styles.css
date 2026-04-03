@@ -1,0 +1,130 @@
+/* Configuración General */
+body {
+    font-family: 'Roboto', sans-serif; /* Uso de Google Fonts [cite: 73, 180] */
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+#sobre-mi {
+    display: flex;
+    flex-direction: column; /* Alinea el título, párrafo e imagen en vertical */
+    align-items: center;    /* Centra horizontalmente todos los hijos */
+    text-align: center;     /* Centra el texto del párrafo */
+}
+
+.img-perfil {
+    display: block;
+    margin: 1.5rem auto;    /* Margen superior/inferior y centrado automático lateral */
+    width: 15rem;           /* Uso de unidad relativa rem según requerimiento */
+    max-width: 80%;         /* Asegura que no desborde en móviles */
+    height: auto;
+    border-radius: 50%;     /* Opcional: para que la foto sea circular */
+    border: 3px solid #2c3e50;
+}
+
+.contenido-sobre-mi {
+    max-width: 600px;       /* Evita que el texto se estire demasiado en pantallas anchas */
+}
+
+header, nav, footer {
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Secciones */
+section {
+    padding: 2rem;
+    max-width: 1000px;
+    margin: auto;
+    display: flex;
+    flex-direction: column; /* Alinea el título, párrafo e imagen en vertical */
+    align-items: center;    /* Centra horizontalmente todos los hijos */
+    text-align: center;     /* Centra el texto del párrafo */
+}
+
+/* Flexbox para Tarjetas [cite: 75, 181] */
+.contenedor-tarjetas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: space-around;
+}
+
+.tarjeta {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 15px;
+    width: 45%; /* Unidad relativa [cite: 76, 183] */
+    min-width: 250px;
+    text-align: center;
+    transition: transform 0.3s ease; /* Transición obligatoria [cite: 81, 183] */
+}
+
+/* Animación Hover [cite: 81] */
+.tarjeta:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Estilos de Tabla y Formulario [cite: 78, 182] */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: left;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 400px;
+}
+
+button {
+    background-color: #2ecc71;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #27ae60;
+}
+
+/* Responsividad */
+img {
+    max-width: 50%; /* Unidad relativa para imágenes [cite: 76] */
+    height: auto;
+}
+
+@media (max-width: 600px) {
+    .tarjeta {
+        width: 100%;
+    }
+}
